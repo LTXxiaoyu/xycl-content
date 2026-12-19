@@ -1,36 +1,16 @@
 # XYCL 内容仓库
 
-XYCL 启动器的模组、地图和光影下载源。启动器只内置下载中心，内容文件按需下载，不打进安装包。
+XYCL 启动器的 Minecraft 26.3 基础包与模组下载源。启动器只内置下载中心，内容文件按需下载，不打进安装包。
 
 - 目录索引：`index.json`
-- 索引地址（GitHub Pages）：https://ltxxiaoyu.github.io/xycl-content/index.json
+- 索引地址：https://ltxxiaoyu.github.io/xycl-content/index.json
+- 下载线路：`routes.json`（中国线路：ghfast.top → gh-proxy.com → hk.gh-proxy.com → GitHub 直连；国外线路相反）
 - 文件存放：GitHub Releases 附件，不直接放进 Git 仓库
 
-## index.json 格式
+## index.json
 
-```json
-{
-  "schema": 1,
-  "generated": "2026-12-19T00:00:00Z",
-  "items": [
-    {
-      "id": "example_mod",
-      "name": "示例模组",
-      "kind": "mod",
-      "version": "1.0.0",
-      "description": "一句话说明",
-      "size": 123456,
-      "sha256": "<64位sha256>",
-      "url": "https://github.com/LTXxiaoyu/xycl-content/releases/download/<tag>/<文件名>"
-    }
-  ]
-}
-```
+`items` 每条包含：`id`、`name`、`kind`（`base` 基础包 / `mod` 模组 / `map` 存档 / `shader` 光影）、`version`、`game`、`author`、`description`、`size`、`sha256`、`url`、`license`、`categories`。
 
-`kind`：`mod`（Horizon 模组 `.hmod`）、`map`（存档地图压缩包）、`shader`（光影包，可选）。
+## 发布
 
-## 发布流程
-
-1. 把 `.hmod` / 地图 `.zip` / 光影 `.zip` 上传到本仓库的 GitHub Releases。
-2. 在 `index.json` 的 `items` 中登记：id、名称、类型、版本、大小、SHA256、下载地址、说明。
-3. 启动器拉取 `index.json`，玩家选择后下载并校验 SHA256。
+在 Actions 手动运行 `publish-content`，会自动下载 Minecraft 26.3 基础文件和注册表模组、校验 SHA256、上传 Release 并更新 `index.json`。

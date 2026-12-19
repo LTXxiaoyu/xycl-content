@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "index": "https://ltxxiaoyu.github.io/xycl-content/index.json",
+  "routes": {
+    "china": [
+      "https://ghfast.top/",
+      "https://gh-proxy.com/",
+      "https://hk.gh-proxy.com/",
+      ""
+    ],
+    "other": [
+      "",
+      "https://ghfast.top/",
+      "https://gh-proxy.com/",
+      "https://hk.gh-proxy.com/"
+    ]
+  },
+  "ip_probe": [
+    "https://api.ip.sb/geoip",
+    "https://ipinfo.io/json"
+  ]
+}
