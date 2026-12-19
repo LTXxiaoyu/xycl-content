@@ -1,22 +1,5 @@
 {
   "schema": 1,
-  "generated": "2026-12-19T06:50:38Z",
-  "items": [
-    {
-      "id": "nit_agartala",
-      "name": "NIT Agartala 校园",
-      "kind": "map",
-      "version": "1.0.0",
-      "game": "26.3",
-      "author": "Pragyaan Gaur",
-      "license": "MIT",
-      "source": "https://github.com/pragyaangaur/nit-agartala-minecraft",
-      "description": "按真实地图 1:1 还原的 NIT Agartala 校园，Minecraft Java 26.3，下载解压后放入 saves。",
-      "folder": "NIT Agartala",
-      "size": 103428708,
-      "sha256": "fb5923715108d5a532b5600c28acdff94c26e742592925551d85e3eca9c64f23",
-      "url": "https://github.com/LTXxiaoyu/xycl-content/releases/download/world-nit-agartala-v1.0.0/NIT_Agartala_world_26.3.zip",
-      "updated": "2026-12-19T06:50:38Z"
-    }
-  ]
+  "generated": "2026-12-19T07:00:59Z",
+  "items": []
 }
