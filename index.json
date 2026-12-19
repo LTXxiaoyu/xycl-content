@@ -1,5 +1,419 @@
 {
   "schema": 1,
-  "generated": "2026-12-19T07:00:59Z",
-  "items": []
+  "generated": "2026-12-19T07:25:52Z",
+  "release": "content-2026-12-19",
+  "items": [
+    {
+      "id": "minecraft_26_3_base",
+      "name": "Minecraft 26.3",
+      "kind": "base",
+      "version": "26.3",
+      "game": "26.3",
+      "author": "Mojang Studios",
+      "description": "Minecraft 26.3 基础资源包（客户端 jar、资源索引与全部资源对象）",
+      "size": 539228160,
+      "sha256": "c67fe424d8772d9c0ed5c037542678e971e20db0cba0a5e554f87e7d725ee637",
+      "url": "https://github.com/LTXxiaoyu/xycl-content/releases/download/content-2026-12-19/horizon-base-26.3.tar",
+      "format": "tar"
+    },
+    {
+      "id": "jei_horizon",
+      "name": "Jei",
+      "kind": "mod",
+      "version": "0.4.8",
+      "game": "26.3",
+      "author": "redere1234",
+      "description": "JEI from Java, ported to Horizon: search every item, see how to craft it and what it is used for, and fill the crafting grid in one click.",
+      "size": 3850774,
+      "sha256": "87ba6230419df36c9b01796faa5272aab28c999b88f8c47e32a1b1ed5a94d633",
+      "url": "https://github.com/LTXxiaoyu/xycl-content/releases/download/content-2026-12-19/jei_horizon-0.4.8.hmod",
+      "license": "MIT",
+      "categories": [
+        "optimization",
+        "library",
+        "management"
+      ],
+      "source": "https://github.com/redere1234/jei-horizon"
+    },
+    {
+      "id": "appleskin_plus",
+      "name": "AppleSkin +",
+      "kind": "mod",
+      "version": "1.1.4",
+      "game": "26.3",
+      "author": "squeek502, Xileon-exe",
+      "description": "The full AppleSkin HUD: saturation, exhaustion, held-food preview, estimated health, tooltips, F3.",
+      "size": 3403807,
+      "sha256": "6335112819a1769923dd900cda98cb35885519e33fa9e93998ad63c0951b23ae",
+      "url": "https://github.com/LTXxiaoyu/xycl-content/releases/download/content-2026-12-19/appleskin_plus-1.1.4.hmod",
+      "license": "Unlicense",
+      "categories": [
+        "food",
+        "utility"
+      ],
+      "source": "https://github.com/Xileon-exe/appleskin_horizon"
+    },
+    {
+      "id": "jade_horizon",
+      "name": "Jade for Horizon",
+      "kind": "mod",
+      "version": "0.1.3",
+      "game": "26.3",
+      "author": "Pierddev",
+      "description": "Shows what you are looking at: the block or entity under the crosshair, its mod, and details like growth, health and contents.",
+      "size": 3387097,
+      "sha256": "5f845a73d672479d703c5b042b153403b8f97bff01c5afa103ad25c4db508fe0",
+      "url": "https://github.com/LTXxiaoyu/xycl-content/releases/download/content-2026-12-19/jade_horizon-0.1.3.hmod",
+      "license": "CC-BY-NC-SA-4.0",
+      "categories": [
+        "utility"
+      ],
+      "source": "https://github.com/Pierddev/jade-horizon"
+    },
+    {
+      "id": "clumps",
+      "name": "Clumps",
+      "kind": "mod",
+      "version": "26.3.2",
+      "game": "26.3",
+      "author": "Jaredlll08, GoldenRose01",
+      "description": "Clumps XP orbs together.",
+      "size": 2905828,
+      "sha256": "43af825f42673998c648483b5d8b74984f60c7f0b84f4df23b332aafe09f7929",
+      "url": "https://github.com/LTXxiaoyu/xycl-content/releases/download/content-2026-12-19/clumps-26.3.2.hmod",
+      "license": "MIT",
+      "categories": [
+        "utility"
+      ],
+      "source": "https://github.com/GoldenRose01/Clumps/tree/horizon-port/horizon"
+    },
+    {
+      "id": "zoom",
+      "name": "Zoom",
+      "kind": "mod",
+      "version": "3.0.3",
+      "game": "26.3",
+      "author": "Horizon",
+      "description": "Hold a key to zoom in; the mouse wheel zooms further while you hold it.",
+      "size": 2880581,
+      "sha256": "53935d0af3307bbe8fa5057103a62b13a8cb6a69431b3058f3981b9c1313d348",
+      "url": "https://github.com/LTXxiaoyu/xycl-content/releases/download/content-2026-12-19/zoom-3.0.3.hmod",
+      "license": "MIT",
+      "categories": [
+        "utility"
+      ],
+      "source": "https://github.com/horizon-rust/horizon-mods/tree/main/native/zoom"
+    },
+    {
+      "id": "world_atlas",
+      "name": "World Atlas",
+      "kind": "mod",
+      "version": "0.4.1",
+      "game": "26.3",
+      "author": "publicusr",
+      "description": "Minimap, world map with cave and Nether layers, entity radar and waypoints with beams.",
+      "size": 3241611,
+      "sha256": "67418dede45bed64a8284e9a04011fff43f6bc6b1ba74a89716c8f385ddfe158",
+      "url": "https://github.com/LTXxiaoyu/xycl-content/releases/download/content-2026-12-19/world_atlas-0.4.1.hmod",
+      "license": "MIT",
+      "categories": [
+        "utility"
+      ],
+      "source": "https://github.com/publicusr/atlas"
+    },
+    {
+      "id": "fps_overlay",
+      "name": "FPS Counter",
+      "kind": "mod",
+      "version": "3.0.2",
+      "game": "26.3",
+      "author": "Horizon",
+      "description": "Frames per second in a corner of the screen, with the minimum and the 1% low.",
+      "size": 2897082,
+      "sha256": "098e7f2f7392d593bada2668be95ee1101d7c070dbf2632d520d7bca8b66f72f",
+      "url": "https://github.com/LTXxiaoyu/xycl-content/releases/download/content-2026-12-19/fps_overlay-3.0.2.hmod",
+      "license": "MIT",
+      "categories": [
+        "utility"
+      ],
+      "source": "https://github.com/horizon-rust/horizon-mods/tree/main/native/fps-overlay"
+    },
+    {
+      "id": "coords_hud",
+      "name": "Coordinates HUD",
+      "kind": "mod",
+      "version": "3.0.0",
+      "game": "26.3",
+      "author": "Horizon",
+      "description": "Your coordinates and facing in a corner of the screen.",
+      "size": 2876965,
+      "sha256": "9ea6c123f2cbb1f461c884d8dcc50dc9efd50bb885844b7ea3bd19a705384055",
+      "url": "https://github.com/LTXxiaoyu/xycl-content/releases/download/content-2026-12-19/coords_hud-3.0.0.hmod",
+      "license": "MIT",
+      "categories": [
+        "utility"
+      ],
+      "source": "https://github.com/horizon-rust/horizon-mods/tree/main/native/coords-hud"
+    },
+    {
+      "id": "durabilityviewer",
+      "name": "Durability Viewer",
+      "kind": "mod",
+      "version": "1.13.1",
+      "game": "26.3",
+      "author": "Giselbaer, fanta, GoldenRose01",
+      "description": "Shows durability of your armor and tools on the HUD.",
+      "size": 2908531,
+      "sha256": "aaa616735757b90a6f87621571c44b2bafa43264682422b5ca19662ec1181c9e",
+      "url": "https://github.com/LTXxiaoyu/xycl-content/releases/download/content-2026-12-19/durabilityviewer-1.13.1.hmod",
+      "license": "MIT",
+      "categories": [
+        "utility"
+      ],
+      "source": "https://github.com/GoldenRose01/DurabilityViewer/tree/horizon-port/horizon"
+    },
+    {
+      "id": "keystrokes",
+      "name": "Keystrokes",
+      "kind": "mod",
+      "version": "3.0.1",
+      "game": "26.3",
+      "author": "Horizon",
+      "description": "Your movement keys, mouse buttons and space bar in a corner, lit while held, with clicks per second.",
+      "size": 2904742,
+      "sha256": "607f263b00e7321e053550198be8b0dd9a1707aef367393d1f0bdfff3dcd958d",
+      "url": "https://github.com/LTXxiaoyu/xycl-content/releases/download/content-2026-12-19/keystrokes-3.0.1.hmod",
+      "license": "MIT",
+      "categories": [
+        "utility"
+      ],
+      "source": "https://github.com/horizon-rust/horizon-mods/tree/main/native/keystrokes"
+    },
+    {
+      "id": "item_scroller",
+      "name": "Item Scroller",
+      "kind": "mod",
+      "version": "0.5.1",
+      "game": "26.3",
+      "author": "caskh",
+      "description": "Move items with the mouse wheel, sort inventories, refill saved crafting recipes, and repeat villager trades with configurable shortcuts.",
+      "size": 3028750,
+      "sha256": "997fbf4f3165ff218d791ff7f6fa9821e51d7aa98e668c2e54b28cb89908facb",
+      "url": "https://github.com/LTXxiaoyu/xycl-content/releases/download/content-2026-12-19/item_scroller-0.5.1.hmod",
+      "license": "LGPL-3.0-only",
+      "categories": [
+        "storage",
+        "management",
+        "utility"
+      ],
+      "source": "https://github.com/caskh/item-scroller"
+    },
+    {
+      "id": "right_click_crops",
+      "name": "Right-Click Crops",
+      "kind": "mod",
+      "version": "2.0.1",
+      "game": "26.3",
+      "author": "AyanoKaito",
+      "description": "Right-click harvest for 16 plant families, with replanting and individual settings.",
+      "size": 2989232,
+      "sha256": "e6b741f6d45f0d498eaf8fddbef5a517955befbedacca0093a4a5b3e64d8b1a1",
+      "url": "https://github.com/LTXxiaoyu/xycl-content/releases/download/content-2026-12-19/right_click_crops-2.0.1.hmod",
+      "license": "MIT",
+      "categories": [
+        "utility",
+        "food"
+      ],
+      "source": "https://github.com/AyanoKaito/horizon-right-click-crops"
+    },
+    {
+      "id": "regions_unexplored",
+      "name": "Regions Unexplored",
+      "kind": "mod",
+      "version": "0.5.10",
+      "game": "26.3",
+      "author": "AdLf0208",
+      "description": "Regions Unexplored's 71 biomes with their blocks, signs, leaves, saplings and items, carried as content and upgraded to 26.3's worldgen shapes.",
+      "size": 4688872,
+      "sha256": "0d0d75da774d523c92dd0aae0bd9b83cf670e172d675cd2d819d220a786fc125",
+      "url": "https://github.com/LTXxiaoyu/xycl-content/releases/download/content-2026-12-19/regions_unexplored-0.5.10.hmod",
+      "license": "MIT",
+      "categories": [
+        "technology"
+      ],
+      "source": "https://github.com/AdLf0208/regions_unexplored"
+    },
+    {
+      "id": "additional_lights",
+      "name": "Additional Lights",
+      "kind": "mod",
+      "version": "3.1.4",
+      "game": "26.3",
+      "author": "mgen256, AdLf0208",
+      "description": "80 decorative lamps, floor torches and wall torches with the mod's own light levels and recipes.",
+      "size": 262863,
+      "sha256": "9fc4f2f9e2a259d475202749c269673301da13a9d2ff0cec6346947becaacb83",
+      "url": "https://github.com/LTXxiaoyu/xycl-content/releases/download/content-2026-12-19/additional_lights-3.1.4.hmod",
+      "license": "MIT",
+      "categories": [
+        "decoration"
+      ],
+      "source": "https://github.com/AdLf0208/additional_lights"
+    },
+    {
+      "id": "simplylight",
+      "name": "Simply Light",
+      "kind": "mod",
+      "version": "0.2.2",
+      "game": "26.3",
+      "author": "Flanks255, AdLf0208",
+      "description": "160 decorative light-emitting blocks and panels in every colour.",
+      "size": 691382,
+      "sha256": "884c5dc49a3823d100c6d7a7eb3f7537fd22d6a4bcf98c09bd96422fa407cbf9",
+      "url": "https://github.com/LTXxiaoyu/xycl-content/releases/download/content-2026-12-19/simplylight-0.2.2.hmod",
+      "license": "MIT",
+      "categories": [
+        "decoration"
+      ],
+      "source": "https://github.com/AdLf0208/simply_light"
+    },
+    {
+      "id": "mcwdoors",
+      "name": "Macaw's Doors",
+      "kind": "mod",
+      "version": "0.1.0",
+      "game": "26.3",
+      "author": "Sketch Macaw, Peachy Macaw, AdLf0208",
+      "description": "239 Macaw's doors on vanilla templates, with the 12 door-print items.",
+      "size": 1244033,
+      "sha256": "c700189996a89e80e350c0c143fa808e8b63fc6f4fa6da5828c7e493e3222142",
+      "url": "https://github.com/LTXxiaoyu/xycl-content/releases/download/content-2026-12-19/mcwdoors-0.1.0.hmod",
+      "license": "MIT",
+      "categories": [
+        "decoration"
+      ],
+      "source": "https://github.com/AdLf0208/mcwdoors"
+    },
+    {
+      "id": "mcwfences",
+      "name": "Macaw's Fences and Walls",
+      "kind": "mod",
+      "version": "1.0.1",
+      "game": "26.3",
+      "author": "Sketch Macaw, Peachy Macaw, unnamed0631",
+      "description": "All 150 of Macaw's Fences and Walls — hedges, fences, gates and walls in eleven woods and a range of stone finishes.",
+      "size": 515365,
+      "sha256": "2613024a492f3a566eedd94c5218876271ded4506871e97a5f4474cf7932ee4b",
+      "url": "https://github.com/LTXxiaoyu/xycl-content/releases/download/content-2026-12-19/mcwfences-1.0.1.hmod",
+      "license": "MIT",
+      "categories": [
+        "decoration"
+      ],
+      "source": "https://github.com/unnamed0631/mcwfences"
+    },
+    {
+      "id": "mcwpaths",
+      "name": "Macaw's Paths and Pavings",
+      "kind": "mod",
+      "version": "0.1.0",
+      "game": "26.3",
+      "author": "Sketch Macaw, Peachy Macaw, AdLf0208",
+      "description": "315 Macaw's paths, pavings, slabs and stairs in stone, wood and soil styles.",
+      "size": 906648,
+      "sha256": "9f4800ee7ed2be45446afc477fcb83b6d8f250b991897d502314e1ed465eefa0",
+      "url": "https://github.com/LTXxiaoyu/xycl-content/releases/download/content-2026-12-19/mcwpaths-0.1.0.hmod",
+      "license": "MIT",
+      "categories": [
+        "decoration"
+      ],
+      "source": "https://github.com/AdLf0208/mcwpaths"
+    },
+    {
+      "id": "mcwtrpdoors",
+      "name": "Macaw's Trapdoors",
+      "kind": "mod",
+      "version": "1.1.5",
+      "game": "26.3",
+      "author": "Sketch Macaw, Peachy Macaw, AdLf0208",
+      "description": "All 179 of Macaw's Trapdoors — vanilla-matched woods plus glass, metal and themed sets.",
+      "size": 605483,
+      "sha256": "c75926e47c2649be36cc86880ac3e09a40035b5134ae96dfb4403be3c2d95905",
+      "url": "https://github.com/LTXxiaoyu/xycl-content/releases/download/content-2026-12-19/mcwtrpdoors-1.1.5.hmod",
+      "license": "MIT",
+      "categories": [
+        "decoration"
+      ],
+      "source": "https://github.com/AdLf0208/mcwtrpdoors"
+    },
+    {
+      "id": "betterfortresses",
+      "name": "YUNG's Better Nether Fortresses",
+      "kind": "mod",
+      "version": "0.2.2",
+      "game": "26.3",
+      "author": "YUNGNICKYOUNG, Acarii, AdLf0208",
+      "description": "A complete redesign of Minecraft's Nether fortresses: one structure (keep, halls, bridges, blaze towers), 18 template pools, 167 templates and 9 loot…",
+      "size": 427896,
+      "sha256": "bae0bb80d9912008e28d5018fc371e2ee8af9ec6167dbe499c7bb80e95cbd871",
+      "url": "https://github.com/LTXxiaoyu/xycl-content/releases/download/content-2026-12-19/betterfortresses-0.2.2.hmod",
+      "license": "LGPL-3.0-only",
+      "categories": [
+        "adventure"
+      ],
+      "source": "https://github.com/AdLf0208/yungs_better_nether_fortresses"
+    },
+    {
+      "id": "betterendisland",
+      "name": "YUNG's Better End Island",
+      "kind": "mod",
+      "version": "0.2.2",
+      "game": "26.3",
+      "author": "YUNGNICKYOUNG, Acarii, AdLf0208",
+      "description": "A complete redesign of the End island: 41 arena structure templates, the dragon-immune arena tag and the mod's strings",
+      "size": 232491,
+      "sha256": "331373a2b0517c0b78c47f7cfe7cd5093f63db2c5ed1aa778428fe54ab38a054",
+      "url": "https://github.com/LTXxiaoyu/xycl-content/releases/download/content-2026-12-19/betterendisland-0.2.2.hmod",
+      "license": "LGPL-3.0-only",
+      "categories": [
+        "adventure"
+      ],
+      "source": "https://github.com/AdLf0208/yungs_better_end_island"
+    },
+    {
+      "id": "wayfarer_stones",
+      "name": "Wayfarer Stones (assets)",
+      "kind": "mod",
+      "version": "0.6.1",
+      "game": "26.3",
+      "author": "bioneisme",
+      "description": "The textures, text, recipes and villages of Wayfarer Stones. Needs the Wayfarer Stones mod.",
+      "size": 18600,
+      "sha256": "075df3102918ff059abab53392584a58a17b9090a352a7d29018be69fde23034",
+      "url": "https://github.com/LTXxiaoyu/xycl-content/releases/download/content-2026-12-19/wayfarer_stones-0.6.1.hmod",
+      "license": "MIT",
+      "categories": [
+        "transportation",
+        "library"
+      ],
+      "source": "https://github.com/Bioneisme/wayfarer-stones"
+    },
+    {
+      "id": "silentgems",
+      "name": "Silent's Gems",
+      "kind": "mod",
+      "version": "5.2.0",
+      "game": "26.3",
+      "author": "SilentChaos512, AdLf0208",
+      "description": "21 gems with storage blocks and 84 ores, plus overworld, nether and end worldgen.",
+      "size": 302704,
+      "sha256": "cd47ec932c984e81ce5b9450a65eeec8ac3b3c48206cc468a63d9979eee0343b",
+      "url": "https://github.com/LTXxiaoyu/xycl-content/releases/download/content-2026-12-19/silentgems-5.2.0.hmod",
+      "license": "MIT",
+      "categories": [
+        "technology",
+        "game-mechanics"
+      ],
+      "source": "https://github.com/AdLf0208/silentgems"
+    }
+  ]
 }
