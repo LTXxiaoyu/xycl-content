@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-19T07:25:52Z",
+  "generated": "2026-12-22T17:36:32Z",
   "release": "content-2026-12-19",
   "items": [
     {
@@ -414,6 +414,19 @@
         "game-mechanics"
       ],
       "source": "https://github.com/AdLf0208/silentgems"
+    },
+    {
+      "id": "minecraft_26_3_runtime",
+      "name": "Minecraft 26.3 Runtime",
+      "kind": "runtime",
+      "version": "26.3",
+      "game": "26.3",
+      "author": "Horizon",
+      "description": "Minecraft 26.3 Horizon prepared runtime (assets, data, worldgen)",
+      "size": 392577593,
+      "sha256": "442ac20fe88b3d630f11114a98ddac6580d201f32cccc20d2d3003adcdbba3bb",
+      "url": "https://github.com/LTXxiaoyu/xycl-content/releases/download/content-2026-12-19/horizon-runtime-26.3.tar.gz",
+      "format": "tar.gz"
     }
   ]
 }
