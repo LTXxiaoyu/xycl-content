@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-22T17:36:32Z",
+  "generated": "2026-12-26T03:35:00Z",
   "release": "content-2026-12-19",
   "items": [
     {
@@ -427,6 +427,78 @@
       "sha256": "442ac20fe88b3d630f11114a98ddac6580d201f32cccc20d2d3003adcdbba3bb",
       "url": "https://github.com/LTXxiaoyu/xycl-content/releases/download/content-2026-12-19/horizon-runtime-26.3.tar.gz",
       "format": "tar.gz"
+    },
+    {
+      "id": "xycl_sodium_26_3",
+      "name": "Sodium (26.3 适配版)",
+      "kind": "fabricmod",
+      "project": "AANobbMI",
+      "version": "sodium-fabric-0.9.4+mc26.3-xycl1",
+      "game": "26.3",
+      "author": "CaffeineMC / XYCL",
+      "description": "Sodium 0.9.4 for Minecraft 26.3, patched by XYCL to skip the PojavLauncher environment check.",
+      "size": 1901441,
+      "sha256": "2c8fea127a4c57fd5ed63630a1efb8f5a7eb4669f4bc34e9b4a6cb43ebef8d4b",
+      "url": "https://github.com/LTXxiaoyu/xycl-content/releases/download/mods-26.3-26.4-1/sodium-fabric-0.9.4%2Bmc26.3-xycl1.jar",
+      "file": "sodium-fabric-0.9.4+mc26.3-xycl1.jar",
+      "license": "LGPL-3.0-only",
+      "categories": [
+        "optimization"
+      ]
+    },
+    {
+      "id": "xycl_iris_26_3",
+      "name": "Iris Shaders (26.3 适配版)",
+      "kind": "fabricmod",
+      "project": "YL57xq9U",
+      "version": "iris-fabric-1.12.3+mc26.3-xycl1",
+      "game": "26.3",
+      "author": "Iris Team / XYCL",
+      "description": "Iris 1.12.3 for Minecraft 26.3, packaged by XYCL (supports the Vulkan render backend).",
+      "size": 3233440,
+      "sha256": "b05f37e8820296bdfcedd79951bc2ed47703289a9c6752d41ec2b533423b15b9",
+      "url": "https://github.com/LTXxiaoyu/xycl-content/releases/download/mods-26.3-26.4-1/iris-fabric-1.12.3%2Bmc26.3-xycl1.jar",
+      "file": "iris-fabric-1.12.3+mc26.3-xycl1.jar",
+      "license": "LGPL-3.0-only",
+      "categories": [
+        "shader"
+      ]
+    },
+    {
+      "id": "xycl_sodium_26_4",
+      "name": "Sodium (26.4 适配版)",
+      "kind": "fabricmod",
+      "project": "AANobbMI",
+      "version": "sodium-fabric-0.9.4+mc26.4-xycl1",
+      "game": "26.4",
+      "author": "CaffeineMC / XYCL",
+      "description": "Sodium 0.9.4 for Minecraft 26.4, patched by XYCL to skip the PojavLauncher environment check.",
+      "size": 2210843,
+      "sha256": "5910e1516178cb1873774e1784627879316f4c539f70585b1f9a23a19fafafff",
+      "url": "https://github.com/LTXxiaoyu/xycl-content/releases/download/mods-26.3-26.4-1/sodium-fabric-0.9.4%2Bmc26.4-xycl1.jar",
+      "file": "sodium-fabric-0.9.4+mc26.4-xycl1.jar",
+      "license": "LGPL-3.0-only",
+      "categories": [
+        "optimization"
+      ]
+    },
+    {
+      "id": "xycl_iris_26_4",
+      "name": "Iris Shaders (26.4 适配版)",
+      "kind": "fabricmod",
+      "project": "YL57xq9U",
+      "version": "iris-fabric-1.12.4+mc26.4-xycl1",
+      "game": "26.4",
+      "author": "Iris Team / XYCL",
+      "description": "Iris 1.12.4 for Minecraft 26.4, packaged by XYCL (supports the Vulkan render backend).",
+      "size": 3346045,
+      "sha256": "e9110a5cff5a9529d022bf94e36a9fdcb531fea31d7c647147a480ed40eebc45",
+      "url": "https://github.com/LTXxiaoyu/xycl-content/releases/download/mods-26.3-26.4-1/iris-fabric-1.12.4%2Bmc26.4-xycl1.jar",
+      "file": "iris-fabric-1.12.4+mc26.4-xycl1.jar",
+      "license": "LGPL-3.0-only",
+      "categories": [
+        "shader"
+      ]
     }
   ]
 }
